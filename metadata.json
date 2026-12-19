@@ -1,0 +1,6 @@
+{
+  "name": "FirstBell",
+  "description": "WhatsApp admission replies for private schools in Hyderabad. Set up by Allu Harisha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
